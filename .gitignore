@@ -15,3 +15,31 @@ buildNumber.properties
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App binaries (download separately — see mobile-automation/apps/README.md)
+*.apk
+*.aab
+
+# Allure
+.allure/
+allure-report/
+
+# Logs
+*.log

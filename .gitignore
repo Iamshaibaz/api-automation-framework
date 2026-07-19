@@ -43,3 +43,7 @@ allure-report/
 
 # Logs
 *.log
+
+# Docker local files
+.docker/
+docker-compose.override.yml

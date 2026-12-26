@@ -1,7 +1,7 @@
-package com.velocitor.api.tests;
+package com.iamshaibaz.api.tests;
 
-import com.velocitor.api.models.Booking;
-import com.velocitor.api.utils.TestDataFactory;
+import com.iamshaibaz.api.models.Booking;
+import com.iamshaibaz.api.utils.TestDataFactory;
 import io.restassured.http.ContentType;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

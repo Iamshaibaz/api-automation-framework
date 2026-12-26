@@ -1,4 +1,4 @@
-package com.velocitor.api.models;
+package com.iamshaibaz.api.models;
 
 /** Request body for {@code POST /auth}. */
 public class AuthCredentials {

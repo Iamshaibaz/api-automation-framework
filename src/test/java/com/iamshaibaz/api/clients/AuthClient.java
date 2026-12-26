@@ -1,7 +1,7 @@
-package com.velocitor.api.clients;
+package com.iamshaibaz.api.clients;
 
-import com.velocitor.api.config.ConfigManager;
-import com.velocitor.api.models.AuthCredentials;
+import com.iamshaibaz.api.config.ConfigManager;
+import com.iamshaibaz.api.models.AuthCredentials;
 import io.restassured.response.Response;
 
 import static io.restassured.RestAssured.given;

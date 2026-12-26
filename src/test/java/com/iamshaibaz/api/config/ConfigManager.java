@@ -1,4 +1,4 @@
-package com.velocitor.api.config;
+package com.iamshaibaz.api.config;
 
 import java.io.InputStream;
 import java.util.Properties;

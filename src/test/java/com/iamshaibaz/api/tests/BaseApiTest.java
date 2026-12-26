@@ -1,8 +1,8 @@
-package com.velocitor.api.tests;
+package com.iamshaibaz.api.tests;
 
-import com.velocitor.api.clients.AuthClient;
-import com.velocitor.api.clients.BookingClient;
-import com.velocitor.api.models.Booking;
+import com.iamshaibaz.api.clients.AuthClient;
+import com.iamshaibaz.api.clients.BookingClient;
+import com.iamshaibaz.api.models.Booking;
 import io.restassured.RestAssured;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;

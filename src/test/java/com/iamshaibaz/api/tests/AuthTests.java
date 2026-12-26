@@ -1,7 +1,7 @@
-package com.velocitor.api.tests;
+package com.iamshaibaz.api.tests;
 
-import com.velocitor.api.config.ConfigManager;
-import com.velocitor.api.models.AuthCredentials;
+import com.iamshaibaz.api.config.ConfigManager;
+import com.iamshaibaz.api.models.AuthCredentials;
 import io.restassured.response.Response;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

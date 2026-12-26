@@ -1,6 +1,6 @@
-package com.velocitor.api.clients;
+package com.iamshaibaz.api.clients;
 
-import com.velocitor.api.models.Booking;
+import com.iamshaibaz.api.models.Booking;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 

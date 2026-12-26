@@ -1,4 +1,4 @@
-package com.velocitor.api.models;
+package com.iamshaibaz.api.models;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonInclude;

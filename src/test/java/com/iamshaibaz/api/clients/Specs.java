@@ -1,6 +1,6 @@
-package com.velocitor.api.clients;
+package com.iamshaibaz.api.clients;
 
-import com.velocitor.api.config.ConfigManager;
+import com.iamshaibaz.api.config.ConfigManager;
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.config.HttpClientConfig;
 import io.restassured.config.RestAssuredConfig;

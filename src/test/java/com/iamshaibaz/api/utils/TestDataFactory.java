@@ -1,6 +1,6 @@
-package com.velocitor.api.utils;
+package com.iamshaibaz.api.utils;
 
-import com.velocitor.api.models.Booking;
+import com.iamshaibaz.api.models.Booking;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;

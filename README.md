@@ -1,4 +1,4 @@
-# Part 1 — API Automation Suite (Rest Assured + Java)
+# API Automation Framework (Rest Assured + Java)
 
 Test automation for **[Restful Booker](https://restful-booker.herokuapp.com)** built with
 **Rest Assured 5**, **JUnit 5**, and **Maven**, targeting **JDK 17+**.
